@@ -10,7 +10,6 @@ A Brazillian Game developer with 5+ years of experience in GameMaker Studio 2 En
 
 I'm currently working on personal projects to post on Steam.
 I'm currently learning GLSL ES 2.0 language.
-
 My main objective on a game its to make it with great satisfying visual feedbacks.
 
 
@@ -19,12 +18,18 @@ My main objective on a game its to make it with great satisfying visual feedback
 ---
 <p align=center>
     <a href="https://nicenisson.itch.io/second-chance">
-        <img src="https://lh3.googleusercontent.com/sitesv/AA5AbUAos8rzNt_lkMmoXCTRUQlqcUiXyZ_jV1yFqCIldHAPbXpMhd5Ew0LBjJB6JmcifCB0BZfYaALfv2AgezIuPtT0brEPhDJm5TRX05GJS3aVPnavcw73lermtaT9irpHCq74oI4XzF2jFHt8BTeJkrtk22fz9PHLQppS74WmG3LSmsGhjlBGByGbgJ8=w16383" width=400>
+        <img src="imgs/SecondChance.gif" width=400>
     </a>
 
 <p align=center>
     <a href="https://nicenisson.itch.io/plataformania">
-        <img src="https://lh3.googleusercontent.com/sitesv/AA5AbUARsvMD_9-VykXzyI2jSoiG_ZbtK1AUYmrJOf7G6PtRCz5UQnd1mhwZmCVbwLjrfP-KiHPFE1tBlmmDtjrayRMcrTRhVYe0j2NQngq0ssEZYnY2gU5Ur6ZGhr7-KJGakVbVIciOVT0Qd-l8VfZRV1uNVCZiyBzQzR5miCVslJ4cIljS7LjtOyYC=w16383" width=400>
+        <img src="imgs/Plataformania.gif" width=400>
+    </a>
+</p>
+
+<p align=center>
+    <a href="https://nicenisson.itch.io/space-shooter">
+        <img src="imgs/SpaceShooter.gif" width=400>
     </a>
 </p>
 
